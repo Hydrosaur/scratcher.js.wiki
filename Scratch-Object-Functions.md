@@ -1,5 +1,7 @@
 **Scratch.render()**: Renders all Sprites.
 
+**Scratch.init([DOM_Element])**: Sets Context and Load Images.
+
 **Scratch.loadImages()**: Reloads imported images. Must be done after importing an image so it can be used for a sprite.
 
 **Scratch.setContext([DOM_Element])**: Sets the context of a canvas.
