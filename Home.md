@@ -1,6 +1,5 @@
 # Welcome to the scratch.js wiki!
-# scratch.js #
-A friendly HTML5 canvas API based on the block-based programming language Scratch
+scratch.js is a friendly HTML5 canvas API based on the block-based programming language Scratch
 
 ## Getting Started ##
 **Download scratch.min.js and link it.**
