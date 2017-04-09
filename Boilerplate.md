@@ -11,3 +11,8 @@
 	<div id="images"></div>
     </body>
     </html>
+
+## main.js
+
+    Scratch.init(document.getElementById('canvas'));
+    console.log(Scratch.game);
