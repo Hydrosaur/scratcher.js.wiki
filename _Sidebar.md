@@ -9,3 +9,5 @@
 [Looks Functions](https://github.com/Hydrosaur/scratch.js/wiki/Looks-Functions)
 
 [scratch.js Boilerplate](https://github.com/Hydrosaur/scratch.js/wiki/Boilerplate)
+
+[Examples](https://github.com/Hydrosaur/scratch.js/examples)
