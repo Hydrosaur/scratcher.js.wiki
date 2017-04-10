@@ -8,8 +8,8 @@
 
 [Looks Functions](https://github.com/Hydrosaur/scratcher.js/wiki/Looks-Functions)
 
+[Sensing Functions](https://github.com/Hydrosaur/scratcher.js/wiki/Sensing-Functions)
+
 [scratcher.js Boilerplate](https://github.com/Hydrosaur/scratcher.js/wiki/Boilerplate)
 
 [Examples](https://github.com/Hydrosaur/scratcher.js/tree/master/examples)
-
-[Examples](https://github.com/Hydrosaur/scratcher.js/wiki/Sensing-Functions)
