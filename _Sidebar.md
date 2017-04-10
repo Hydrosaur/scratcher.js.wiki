@@ -10,4 +10,4 @@
 
 [scratch.js Boilerplate](https://github.com/Hydrosaur/scratch.js/wiki/Boilerplate)
 
-[Examples](https://github.com/Hydrosaur/scratch.js/examples)
+[Examples](https://github.com/Hydrosaur/scratch.js/tree/master/examples)
