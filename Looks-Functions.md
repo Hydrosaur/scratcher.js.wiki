@@ -2,4 +2,4 @@
 
 **sprite.hide()**: Makes the sprite invisible.
 
-**sprite.changeImage([string])**: Makes the sprite visible.
+**sprite.changeImage([string])**: Changes the image of the sprite.
