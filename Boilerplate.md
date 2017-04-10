@@ -8,10 +8,18 @@
     </head>
     <body>
         <canvas id="canvas" style="border: 1px solid black"></canvas>
-        <div id="images"></div>
     </body>
     </html>
 ## main.js
 
     Scratch.init(document.getElementById('canvas'));
-    console.log(Scratch.game);
+    Scratch.importImage("char", "js/idle.png");
+    Scratch.loadImages(start);
+
+
+    function start() {
+	    var sprite1 = new Sprite("char");
+	    sprite1.goto(0, 0);
+	    sprite1.draw();
+	    console.log(Scratch.game);
+    }
