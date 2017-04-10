@@ -13,7 +13,7 @@
 ## main.js
 
     Scratch.init(document.getElementById('canvas'));
-    Scratch.importImage("char", "js/idle.png");
+    Scratch.importImage("char", "http://gregfranko.com/images/JavaScript-logo-small.png");
     Scratch.loadImages(start);
 
 
