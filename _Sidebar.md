@@ -1,13 +1,15 @@
-**Welcome to scratch.js**
+**Welcome to scratcher.js**
 
-[Home](https://github.com/Hydrosaur/scratch.js/wiki/)
+[Home](https://github.com/Hydrosaur/scratcher.js/wiki/)
 
-[Scratch Object Functions](https://github.com/Hydrosaur/scratch.js/wiki/Scratch-Object-Functions)
+[Scratch Object Functions](https://github.com/Hydrosaur/scratcher.js/wiki/Scratch-Object-Functions)
 
-[Motion Functions](https://github.com/Hydrosaur/scratch.js/wiki/Motion-Functions)
+[Motion Functions](https://github.com/Hydrosaur/scratcher.js/wiki/Motion-Functions)
 
-[Looks Functions](https://github.com/Hydrosaur/scratch.js/wiki/Looks-Functions)
+[Looks Functions](https://github.com/Hydrosaur/scratcher.js/wiki/Looks-Functions)
 
-[scratch.js Boilerplate](https://github.com/Hydrosaur/scratch.js/wiki/Boilerplate)
+[scratcher.js Boilerplate](https://github.com/Hydrosaur/scratcher.js/wiki/Boilerplate)
 
-[Examples](https://github.com/Hydrosaur/scratch.js/tree/master/examples)
+[Examples](https://github.com/Hydrosaur/scratcher.js/tree/master/examples)
+
+[Examples](https://github.com/Hydrosaur/scratcher.js/wiki/Sensing-Functions)
