@@ -4,10 +4,10 @@
     <html>
     <head>
         <title>Scratch.js</title>
-        <script type="text/javascript" src="/js/scratch.js"></script>
+        <script type="text/javascript" src="js/scratch.js"></script>
     </head>
     <body>
-        <canvas id="canvas" style="border: 1px solid black"></canvas>
+        <canvas id="canvas" width="640" height="480" style="border: 1px solid black"></canvas>
     </body>
     </html>
 ## main.js
@@ -19,7 +19,7 @@
 
     function start() {
 	    var sprite1 = new Sprite("char");
-	    sprite1.goto(0, 0);
+	    sprite1.goto(-50, -50);
 	    sprite1.draw();
 	    console.log(Scratch.game);
     }
