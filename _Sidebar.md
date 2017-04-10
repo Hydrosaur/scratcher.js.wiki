@@ -7,3 +7,5 @@
 [Motion Functions](https://github.com/Hydrosaur/scratch.js/wiki/Motion-Functions)
 
 [Looks Functions](https://github.com/Hydrosaur/scratch.js/wiki/Looks-Functions)
+
+[scratch.js Boilerplate](https://github.com/Hydrosaur/scratch.js/wiki/Boilerplate)
