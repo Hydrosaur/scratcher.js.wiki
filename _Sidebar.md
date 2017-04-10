@@ -1,1 +1,9 @@
-Hoi
+**Welcome to scratch.js**
+
+[Home](https://github.com/Hydrosaur/scratch.js/wiki/)
+
+[Scratch Object Functions](https://github.com/Hydrosaur/scratch.js/wiki/Scratch-Object-Functions)
+
+[Motion Functions](https://github.com/Hydrosaur/scratch.js/wiki/Motion-Functions)
+
+[Looks Functions](https://github.com/Hydrosaur/scratch.js/wiki/Looks-Functions)
