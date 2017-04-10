@@ -1,0 +1,1 @@
+**Scratch.iskeydown[keyCode]**: Detects when a key is down. Returns true or false.
